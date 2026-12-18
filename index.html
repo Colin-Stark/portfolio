@@ -1,0 +1,697 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Collins Olokpedje - Freelance Software Developer based in Toronto. Specializing in Flutter, Dart, PHP, JavaScript, TypeScript, Solidity, and Cloud Infrastructure.">
+    <meta name="theme-color" content="#6366f1">
+    <title>Collins Olokpedje | Freelance Software Developer</title>
+
+    <!-- Open Graph / Social Sharing -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Collins Olokpedje | Freelance Software Developer">
+    <meta property="og:description" content="Freelance Software Developer based in Toronto, building high-quality software with Flutter, JavaScript, TypeScript, AWS, and Solidity.">
+    <meta property="og:image" content="https://github.com/Colin-Stark.png">
+    <meta property="og:url" content="https://colin-stark.github.io/">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Collins Olokpedje | Freelance Software Developer">
+    <meta name="twitter:description" content="Freelance Software Developer based in Toronto, building high-quality software with Flutter, JavaScript, TypeScript, AWS, and Solidity.">
+    <meta name="twitter:image" content="https://github.com/Colin-Stark.png">
+
+    <!-- PWA Manifest -->
+    <link rel="manifest" href="manifest.json">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="apple-mobile-web-app-title" content="Collins Olokpedje">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="alternate icon" href="favicon.svg">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="nav" id="nav">
+        <div class="nav-container">
+            <a href="#" class="nav-logo" aria-label="Go to homepage">
+                <span class="logo-mark">CO</span>
+                <span class="logo-text">Collins Olokpedje</span>
+            </a>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+                <span class="hamburger"></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark/light theme">
+                <svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="12" cy="12" r="5"></circle>
+                    <line x1="12" y1="1" x2="12" y2="3"></line>
+                    <line x1="12" y1="21" x2="12" y2="23"></line>
+                    <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                    <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                    <line x1="1" y1="12" x2="3" y2="12"></line>
+                    <line x1="21" y1="12" x2="23" y2="12"></line>
+                    <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                    <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                </svg>
+                <svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                </svg>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-background">
+            <div class="gradient-orb orb-1"></div>
+            <div class="gradient-orb orb-2"></div>
+            <div class="gradient-orb orb-3"></div>
+            <canvas id="heroCanvas" class="hero-canvas"></canvas>
+        </div>
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span class="badge-dot"></span>
+                    <span>Open to freelance & global opportunities</span>
+                </div>
+                <h1 class="hero-title">
+                    Hi, I'm <span class="highlight">Collins Olokpedje</span>
+                </h1>
+                <p class="hero-subtitle">
+                    Freelance Software Developer based in <strong>Toronto, Canada</strong> — building high-quality, user-friendly software that solves real-world problems.
+                </p>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number" data-target="215">0</span>
+                        <span class="stat-label">Repositories</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number" data-target="84">0</span>
+                        <span class="stat-label">GitHub Stars</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number" data-target="8">0</span>
+                        <span class="stat-label">Core Technologies</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number" data-target="3">0</span>
+                        <span class="stat-label">Certifications</span>
+                    </div>
+                </div>
+                <div class="hero-actions">
+                    <a href="#projects" class="btn btn-primary">
+                        <span>View My Work</span>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7"></path>
+                        </svg>
+                    </a>
+                    <a href="#contact" class="btn btn-secondary">
+                        <span>Get In Touch</span>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                            <polyline points="22,6 12,13 2,6"></polyline>
+                        </svg>
+                    </a>
+                </div>
+                <div class="hero-social">
+                    <a href="https://github.com/Colin-Stark" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="GitHub">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/>
+                        </svg>
+                    </a>
+                    <a href="https://www.linkedin.com/in/collins-olokpedje/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                        </svg>
+                    </a>
+                    <a href="https://twitter.com/freaking_colin" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Twitter/X">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="code-window">
+                    <div class="window-header">
+                        <div class="window-controls">
+                            <span class="control close"></span>
+                            <span class="control minimize"></span>
+                            <span class="control maximize"></span>
+                        </div>
+                        <div class="window-title">developer.js</div>
+                    </div>
+                    <div class="code-content">
+                        <pre><code class="code-lines"><span class="keyword">const</span> developer = <span class="brace">{</span>
+  <span class="property">name</span>: <span class="string">"Collins Olokpedje"</span>,
+  <span class="property">role</span>: <span class="string">"Freelance Software Developer"</span>,
+  <span class="property">location</span>: <span class="string">"Toronto, Canada"</span>,
+  <span class="property">stack</span>: [
+    <span class="string">"Flutter/Dart"</span>,
+    <span class="string">"JavaScript/TypeScript"</span>,
+    <span class="string">"PHP/MySQL"</span>,
+    <span class="string">"Solidity"</span>,
+    <span class="string">"AWS/Terraform"</span>
+  ],
+  <span class="property">focus</span>: <span class="string">"Clean code & scalable architecture"</span>,
+  <span class="property">status</span>: <span class="string">"Open to opportunities"</span>
+<span class="brace">}</span>;
+
+<span class="function">console.log</span>(<span class="string">`Building the future with ${developer.stack.join(', ')}`</span>);</code></pre>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 5v14M19 12l-7 7-7-7"></path>
+            </svg>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">About Me</span>
+                <h2 class="section-title">Passionate about <span class="highlight">clean code</span> & <span class="highlight">scalable solutions</span></h2>
+            </div>
+            <div class="about-grid">
+                <div class="about-content">
+                    <p class="about-text lead">
+                        I'm Collins, a freelance software developer based in Toronto with a passion for building high-quality, user-friendly software that solves real-world problems.
+                    </p>
+                    <p class="about-text">
+                        With a diverse technology stack spanning <strong>Flutter/Dart</strong> for cross-platform mobile apps, <strong>JavaScript/TypeScript</strong> for modern web applications, <strong>PHP/MySQL</strong> for robust backends, and <strong>Solidity</strong> for blockchain development — I bring a full-spectrum approach to software engineering.
+                    </p>
+                    <p class="about-text">
+                        I'm a <strong>HarperDB Ambassador</strong> and have earned recognition as a <strong>Pair Extraordinaire</strong> and <strong>Pull Shark (×2)</strong> on GitHub. My work emphasizes clean architecture, test-driven development, and scalable cloud infrastructure using AWS and Terraform.
+                    </p>
+                    <div class="about-highlights">
+                        <div class="highlight-item">
+                            <div class="highlight-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                                </svg>
+                            </div>
+                            <div class="highlight-info">
+                                <h4>215+ Repositories</h4>
+                                <p>Active open-source contributor</p>
+                            </div>
+                        </div>
+                        <div class="highlight-item">
+                            <div class="highlight-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                                </svg>
+                            </div>
+                            <div class="highlight-info">
+                                <h4>HarperDB Ambassador</h4>
+                                <p>Recognized community advocate</p>
+                            </div>
+                        </div>
+                        <div class="highlight-item">
+                            <div class="highlight-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                                    <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                                </svg>
+                            </div>
+                            <div class="highlight-info">
+                                <h4>Terraform Certified</h4>
+                                <p>HashiCorp Certified Associate 2026</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="image-frame">
+                        <div class="avatar-placeholder">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <circle cx="12" cy="8" r="4"></circle>
+                                <path d="M12 14c-4 0-8 3-8 6v2h16v-2c0-3-4-6-8-6z"></path>
+                            </svg>
+                        </div>
+                        <div class="floating-cards">
+                            <div class="float-card card-1">
+                                <span class="card-icon">🚀</span>
+                                <span>Open to Work</span>
+                            </div>
+                            <div class="float-card card-2">
+                                <span class="card-icon">🌍</span>
+                                <span>Global Remote</span>
+                            </div>
+                            <div class="float-card card-3">
+                                <span class="card-icon">☁️</span>
+                                <span>Cloud Native</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section skills">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Technical Skills</span>
+                <h2 class="section-title">Technologies I <span class="highlight">work with</span></h2>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3 class="category-title">Frontend & Mobile</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag" data-tooltip="Flutter">Flutter</span>
+                        <span class="skill-tag" data-tooltip="Dart">Dart</span>
+                        <span class="skill-tag" data-tooltip="JavaScript">JavaScript</span>
+                        <span class="skill-tag" data-tooltip="TypeScript">TypeScript</span>
+                        <span class="skill-tag" data-tooltip="HTML5">HTML5</span>
+                        <span class="skill-tag" data-tooltip="CSS3">CSS3</span>
+                        <span class="skill-tag" data-tooltip="Bootstrap">Bootstrap</span>
+                        <span class="skill-tag" data-tooltip="Figma">Figma</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3 class="category-title">Backend & APIs</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag" data-tooltip="Node.js">Node.js</span>
+                        <span class="skill-tag" data-tooltip="Express.js">Express.js</span>
+                        <span class="skill-tag" data-tooltip="Fastify">Fastify</span>
+                        <span class="skill-tag" data-tooltip="PHP">PHP</span>
+                        <span class="skill-tag" data-tooltip="MySQL">MySQL</span>
+                        <span class="skill-tag" data-tooltip="REST APIs">REST APIs</span>
+                        <span class="skill-tag" data-tooltip="JWT Auth">JWT Auth</span>
+                        <span class="skill-tag" data-tooltip="MCP">MCP</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3 class="category-title">Cloud & DevOps</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag" data-tooltip="AWS">AWS</span>
+                        <span class="skill-tag" data-tooltip="Terraform">Terraform</span>
+                        <span class="skill-tag" data-tooltip="Docker">Docker</span>
+                        <span class="skill-tag" data-tooltip="Ansible">Ansible</span>
+                        <span class="skill-tag" data-tooltip="OpenTofu">OpenTofu</span>
+                        <span class="skill-tag" data-tooltip="Spacelift">Spacelift</span>
+                        <span class="skill-tag" data-tooltip="Serverless">Serverless</span>
+                        <span class="skill-tag" data-tooltip="CI/CD">CI/CD</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3 class="category-title">Blockchain & Other</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag" data-tooltip="Solidity">Solidity</span>
+                        <span class="skill-tag" data-tooltip="Web3">Web3</span>
+                        <span class="skill-tag" data-tooltip="Kotlin">Kotlin</span>
+                        <span class="skill-tag" data-tooltip="Python">Python</span>
+                        <span class="skill-tag" data-tooltip="C">C</span>
+                        <span class="skill-tag" data-tooltip="Lua">Lua</span>
+                        <span class="skill-tag" data-tooltip="PowerShell">PowerShell</span>
+                        <span class="skill-tag" data-tooltip="HarperDB">HarperDB</span>
+                    </div>
+                </div>
+            </div>
+            <div class="skills-proficiency">
+                <h3 class="proficiency-title">Proficiency Levels</h3>
+                <div class="proficiency-bars">
+                    <div class="proficiency-item">
+                        <div class="proficiency-header">
+                            <span class="proficiency-name">JavaScript/TypeScript</span>
+                            <span class="proficiency-percent">95%</span>
+                        </div>
+                        <div class="proficiency-bar"><div class="proficiency-fill" style="width: 95%"></div></div>
+                    </div>
+                    <div class="proficiency-item">
+                        <div class="proficiency-header">
+                            <span class="proficiency-name">Flutter/Dart</span>
+                            <span class="proficiency-percent">90%</span>
+                        </div>
+                        <div class="proficiency-bar"><div class="proficiency-fill" style="width: 90%"></div></div>
+                    </div>
+                    <div class="proficiency-item">
+                        <div class="proficiency-header">
+                            <span class="proficiency-name">Node.js/Express/Fastify</span>
+                            <span class="proficiency-percent">90%</span>
+                        </div>
+                        <div class="proficiency-bar"><div class="proficiency-fill" style="width: 90%"></div></div>
+                    </div>
+                    <div class="proficiency-item">
+                        <div class="proficiency-header">
+                            <span class="proficiency-name">PHP/MySQL</span>
+                            <span class="proficiency-percent">85%</span>
+                        </div>
+                        <div class="proficiency-bar"><div class="proficiency-fill" style="width: 85%"></div></div>
+                    </div>
+                    <div class="proficiency-item">
+                        <div class="proficiency-header">
+                            <span class="proficiency-name">AWS/Terraform</span>
+                            <span class="proficiency-percent">85%</span>
+                        </div>
+                        <div class="proficiency-bar"><div class="proficiency-fill" style="width: 85%"></div></div>
+                    </div>
+                    <div class="proficiency-item">
+                        <div class="proficiency-header">
+                            <span class="proficiency-name">Solidity/Web3</span>
+                            <span class="proficiency-percent">75%</span>
+                        </div>
+                        <div class="proficiency-bar"><div class="proficiency-fill" style="width: 75%"></div></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section projects">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Featured Projects</span>
+                <h2 class="section-title">Selected work from <span class="highlight">215+ repositories</span></h2>
+            </div>
+            <div class="projects-filter">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="backend">Backend/API</button>
+                <button class="filter-btn" data-filter="cloud">Cloud/DevOps</button>
+                <button class="filter-btn" data-filter="fullstack">Full Stack</button>
+                <button class="filter-btn" data-filter="mobile">Mobile</button>
+                <button class="filter-btn" data-filter="blockchain">Blockchain</button>
+            </div>
+            <div class="projects-grid" id="projectsGrid">
+                <!-- Projects will be rendered by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="section experience">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Experience & Education</span>
+                <h2 class="section-title">My <span class="highlight">journey</span> so far</h2>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item featured-cert">
+                    <div class="timeline-marker aws-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">Dec 5, 2026</div>
+                        <h3 class="timeline-title">AWS Certified Cloud Practitioner</h3>
+                        <p class="timeline-description">Earned AWS Cloud Practitioner certification — validating foundational cloud knowledge, AWS services, security, architecture, pricing, and support. Demonstrates commitment to cloud excellence and AWS best practices.</p>
+                        <span class="timeline-tag certification-tag">Certification <span class="cert-badge">NEW</span></span>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">2026</div>
+                        <h3 class="timeline-title">HashiCorp Certified Terraform Associate</h3>
+                        <p class="timeline-description">Achieved Terraform Associate certification (2026), demonstrating expertise in Infrastructure as Code, cloud provisioning, and Terraform workflow management.</p>
+                        <span class="timeline-tag">Certification</span>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">2024-Present</div>
+                        <h3 class="timeline-title">HarperDB Ambassador</h3>
+                        <p class="timeline-description">Selected as a HarperDB Ambassador — advocating for the distributed database platform, creating content, and engaging with the developer community.</p>
+                        <span class="timeline-tag">Ambassadorship</span>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">2023-Present</div>
+                        <h3 class="timeline-title">Freelance Software Developer</h3>
+                        <p class="timeline-description">Building custom software solutions for clients globally. Specializing in cross-platform mobile apps (Flutter), scalable web APIs (Node.js/TypeScript), cloud infrastructure (AWS/Terraform), and blockchain applications (Solidity).</p>
+                        <span class="timeline-tag">Freelance</span>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">2022-2023</div>
+                        <h3 class="timeline-title">Full Stack Development Focus</h3>
+                        <p class="timeline-description">Deepened expertise in modern web development — mastering React ecosystem, serverless architectures, database design, and DevOps practices through intensive project work and open-source contributions.</p>
+                        <span class="timeline-tag">Learning Phase</span>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">2021-2022</div>
+                        <h3 class="timeline-title">Computer Science Foundation</h3>
+                        <p class="timeline-description">Built strong fundamentals in algorithms, data structures, software design patterns, and multiple programming languages including C, Java, Python, and Kotlin.</p>
+                        <span class="timeline-tag">Education</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GitHub Stats Section -->
+    <section class="section github-stats">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">GitHub Activity</span>
+                <h2 class="section-title">Open source <span class="highlight">contributions</span></h2>
+            </div>
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M9 11l3 3L22 4"></path>
+                            <path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"></path>
+                        </svg>
+                    </div>
+                    <div class="stat-info">
+                        <span class="stat-value">215</span>
+                        <span class="stat-name">Public Repositories</span>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                        </svg>
+                    </div>
+                    <div class="stat-info">
+                        <span class="stat-value">84</span>
+                        <span class="stat-name">Total Stars Earned</span>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                            <circle cx="9" cy="7" r="4"></circle>
+                            <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                            <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                        </svg>
+                    </div>
+                    <div class="stat-info">
+                        <span class="stat-value">33</span>
+                        <span class="stat-name">Followers</span>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <line x1="2" y1="12" x2="22" y2="12"></line>
+                            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                        </svg>
+                    </div>
+                    <div class="stat-info">
+                        <span class="stat-value">52</span>
+                        <span class="stat-name">Following</span>
+                    </div>
+                </div>
+            </div>
+            <div class="achievements">
+                <h3>Certifications & Achievements</h3>
+                <div class="achievement-badges">
+                    <div class="achievement-badge featured-aws">
+                        <div class="badge-icon aws-icon">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M13.203 1.07c-.613 0-1.13.566-1.074 1.195l.458 5.125H8.816c-.67 0-1.214.544-1.214 1.213v5.345c0 .67.544 1.214 1.214 1.214h5.344c.669 0 1.213-.544 1.213-1.214V7.988c0-.516-.31-.957-.76-1.113l4.842-4.841c.35-.35.35-.915 0-1.264l-1.584-1.584c-.35-.35-.914-.35-1.264 0l-4.841 4.84zm1.213 1.826l3.647 3.647-6.482 6.482H5.595v-5.345c0-.67-.544-1.213-1.213-1.213H2.23C1.56 5.76 1.015 6.306 1.074 6.919L.616 12.045c-.055.612.566 1.13 1.195 1.074l5.125-.458v5.344c0 .67.544 1.214 1.213 1.214h5.345c.669 0 1.213-.544 1.213-1.214V14.6c0-.516.31-.957.76-1.113l4.841-4.841c.35-.35.35-.914 0-1.264l-1.584-1.584c-.35-.35-.915-.35-1.264 0l-4.842 4.842H14.416z"/>
+                            </svg>
+                        </div>
+                        <div class="badge-info">
+                            <span class="badge-name">AWS Certified Cloud Practitioner</span>
+                            <span class="badge-desc">Earned Dec 5, 2026 · Validates cloud foundations</span>
+                        </div>
+                        <span class="cert-new-badge">NEW</span>
+                    </div>
+                    <div class="achievement-badge">
+                        <div class="badge-icon">🎖️</div>
+                        <div class="badge-info">
+                            <span class="badge-name">HashiCorp Terraform Associate</span>
+                            <span class="badge-desc">Infrastructure as Code certification</span>
+                        </div>
+                    </div>
+                    <div class="achievement-badge">
+                        <div class="badge-icon">🎖️</div>
+                        <div class="badge-info">
+                            <span class="badge-name">HarperDB Ambassador</span>
+                            <span class="badge-desc">Official community advocate</span>
+                        </div>
+                    </div>
+                    <div class="achievement-badge">
+                        <div class="badge-icon">🤝</div>
+                        <div class="badge-info">
+                            <span class="badge-name">Pair Extraordinaire</span>
+                            <span class="badge-desc">Excellence in pair programming</span>
+                        </div>
+                    </div>
+                    <div class="achievement-badge">
+                        <div class="badge-icon">🦈</div>
+                        <div class="badge-info">
+                            <span class="badge-name">Pull Shark ×2</span>
+                            <span class="badge-desc">Merged PRs in 2+ repos</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Get In Touch</span>
+                <h2 class="section-title">Let's build something <span class="highlight">amazing together</span></h2>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <p class="contact-lead">I'm currently open to freelance projects, contract work, and full-time opportunities globally. Whether you need a mobile app, web API, cloud infrastructure, or blockchain solution — let's talk.</p>
+                    <div class="contact-methods">
+                        <a href="mailto:collins.olokpedje@gmail.com" class="contact-method">
+                            <div class="method-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                                    <polyline points="22,6 12,13 2,6"></polyline>
+                                </svg>
+                            </div>
+                            <div class="method-info">
+                                <span class="method-label">Email</span>
+                                <span class="method-value">collins.olokpedje@gmail.com</span>
+                            </div>
+                        </a>
+                        <a href="https://github.com/Colin-Stark" target="_blank" rel="noopener noreferrer" class="contact-method">
+                            <div class="method-icon">
+                                <svg viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/>
+                                </svg>
+                            </div>
+                            <div class="method-info">
+                                <span class="method-label">GitHub</span>
+                                <span class="method-value">github.com/Colin-Stark</span>
+                            </div>
+                        </a>
+                        <a href="https://www.linkedin.com/in/collins-olokpedje/" target="_blank" rel="noopener noreferrer" class="contact-method">
+                            <div class="method-icon">
+                                <svg viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                                </svg>
+                            </div>
+                            <div class="method-info">
+                                <span class="method-label">LinkedIn</span>
+                                <span class="method-value">linkedin.com/in/collins-olokpedje</span>
+                            </div>
+                        </a>
+                        <a href="https://twitter.com/freaking_colin" target="_blank" rel="noopener noreferrer" class="contact-method">
+                            <div class="method-icon">
+                                <svg viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+                                </svg>
+                            </div>
+                            <div class="method-info">
+                                <span class="method-label">Twitter/X</span>
+                                <span class="method-value">@freaking_colin</span>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm" action="https://formspree.io/f/your-form-id" method="POST">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" required placeholder="Your name">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required placeholder="your@email.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <select id="subject" name="subject" required>
+                            <option value="">Select a topic</option>
+                            <option value="freelance">Freelance Project</option>
+                            <option value="contract">Contract Work</option>
+                            <option value="fulltime">Full-time Opportunity</option>
+                            <option value="collaboration">Collaboration</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" required placeholder="Tell me about your project..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">
+                        <span>Send Message</span>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="5" y1="12" x2="19" y2="12"></line>
+                            <polyline points="12 5 19 12 12 19"></polyline>
+                        </svg>
+                    </button>
+                    <p class="form-note">Or email me directly at <a href="mailto:collins.olokpedje@gmail.com">collins.olokpedje@gmail.com</a></p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <span class="logo-mark">CO</span>
+                    <p>Freelance Software Developer based in Toronto, building high-quality software that solves real-world problems.</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Connect</h4>
+                        <a href="https://github.com/Colin-Stark" target="_blank" rel="noopener noreferrer">GitHub</a>
+                        <a href="https://www.linkedin.com/in/collins-olokpedje/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                        <a href="https://twitter.com/freaking_colin" target="_blank" rel="noopener noreferrer">Twitter/X</a>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Skills</h4>
+                        <a href="#skills">Flutter/Dart</a>
+                        <a href="#skills">JavaScript/TypeScript</a>
+                        <a href="#skills">Node.js/Express</a>
+                        <a href="#skills">AWS/Terraform</a>
+                        <a href="#skills">Solidity</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Collins Olokpedje. Built with vanilla HTML, CSS & JavaScript.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
